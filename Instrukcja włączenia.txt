@@ -1,0 +1,6 @@
+Jeśli chcemy uruchomić na emulatorze, wymagany jest emulator Android z wersją wyższą niż 5.0
+
+Otworzyć folder w Visual Studio Code
+W terminalu wykonać polecenie npm install
+Uruchomić serwer deweloperski poleceniem npm start
+Wcisnąć klawisz "a" w celu przejścia do do emulatora Android.
